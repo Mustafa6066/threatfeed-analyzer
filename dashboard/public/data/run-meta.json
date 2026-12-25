@@ -1,1 +1,1 @@
-{"runId":"20261224-060935","generatedAt":"2026-12-24T06:09:58.705Z","engine":"powershell","fallbackReason":null,"feedsTotal":24,"feedsOk":20,"fetched":375,"matched":95,"newArticles":95,"shiftBriefSize":10,"cveCount":4767,"nvdWarning":null}
+{"runId":"20261225-060928","generatedAt":"2026-12-25T06:09:51.014Z","engine":"powershell","fallbackReason":null,"feedsTotal":24,"feedsOk":20,"fetched":375,"matched":93,"newArticles":93,"shiftBriefSize":10,"cveCount":4159,"nvdWarning":null}
